@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# never commit device keys or credentials
+config.json
+*credentials*.json
+window_state.json
+devices.json
+tinytuya.json
+tuya-raw.json
+snapshot.json

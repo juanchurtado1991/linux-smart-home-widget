@@ -1,0 +1,28 @@
+[project]
+name = "linux-smart-home-widget"
+version = "0.1.0"
+description = "Local-first desktop widget to control Tuya and Kasa/Tapo devices on Linux"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = ["python-kasa>=0.10", "tinytuya>=1.16"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["smarthome"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
